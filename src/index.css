@@ -1,0 +1,233 @@
+@import "tailwindcss";
+@import "./design-system/tokens.css";
+
+@theme inline {
+  --color-brand-pink: var(--color-pink);
+  --color-brand-orange: var(--color-orange);
+  --color-brand-yellow: var(--color-yellow);
+  --color-brand-peach: var(--color-peach);
+  --color-brand-cream: var(--color-cream);
+  --color-brand-warm: var(--color-cream-warm);
+  --color-brand-charcoal: var(--color-charcoal);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: clip;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-pink);
+    outline-offset: 3px;
+  }
+}
+
+/* Reusable Layout Primitives */
+.dt-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
+}
+
+.dt-container-narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
+}
+
+.dt-section {
+  padding-block: var(--space-section);
+  position: relative;
+}
+
+/* Editorial Eyebrow Label */
+.dt-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--color-pink);
+}
+
+/* Tactile Brand Buttons */
+.dt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.7rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition:
+    transform var(--duration-fast) var(--ease-playful),
+    background-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    box-shadow var(--duration-fast) var(--ease-editorial);
+  white-space: nowrap;
+}
+
+.dt-btn:active {
+  transform: scale(0.97);
+}
+
+.dt-btn-primary {
+  background-color: var(--color-pink);
+  color: #fffdf9;
+  border: 1.5px solid var(--color-pink);
+  box-shadow: 0 6px 20px rgba(237, 17, 98, 0.22);
+}
+
+.dt-btn-primary:hover {
+  background-color: var(--color-pink-deep);
+  border-color: var(--color-pink-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(237, 17, 98, 0.28);
+}
+
+.dt-btn-dark {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  border: 1.5px solid var(--color-charcoal);
+}
+
+.dt-btn-dark:hover {
+  background-color: var(--color-orange);
+  border-color: var(--color-orange);
+  transform: translateY(-2px);
+}
+
+.dt-btn-outline {
+  background-color: rgba(255, 253, 249, 0.85);
+  color: var(--color-charcoal);
+  border: 1.5px solid var(--color-border-strong);
+  backdrop-filter: blur(8px);
+}
+
+.dt-btn-outline:hover {
+  border-color: var(--color-pink);
+  color: var(--color-pink);
+  transform: translateY(-2px);
+}
+
+.dt-btn-outline-light {
+  background-color: rgba(255, 253, 249, 0.14);
+  color: #fffdf9;
+  border: 1.5px solid rgba(255, 253, 249, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.dt-btn-outline-light:hover {
+  background-color: #fffdf9;
+  color: var(--color-charcoal);
+  transform: translateY(-2px);
+}
+
+/* Marquee Band */
+@keyframes dt-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.dt-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: dt-marquee 30s linear infinite;
+}
+
+.dt-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Repeating craft doodle strip from brand_look.png */
+.dt-pattern-strip {
+  background-image: url('/assets/brand/craft-pattern-band.webp');
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  background-position: center;
+}
+
+/* Empty photo box treatment (never fabricated imagery) */
+.dt-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(253, 209, 176, 0.16),
+      rgba(253, 209, 176, 0.16) 10px,
+      rgba(255, 253, 249, 0.7) 10px,
+      rgba(255, 253, 249, 0.7) 20px
+    );
+  border: 1.5px dashed rgba(237, 17, 98, 0.35);
+  color: var(--color-ink-muted);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dt-marquee-track {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

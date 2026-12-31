@@ -1,0 +1,570 @@
+{
+  "brand": {
+    "mainLogo": "/assets/brand/main-logo.png",
+    "brandLook": "/assets/brand/brand-look.webp",
+    "patternBand": "/assets/brand/craft-pattern-band.webp",
+    "stickerLogo": "/assets/brand/logo-sticker.png"
+  },
+  "doodles": {
+    "doodle-swatches": {
+      "src": "/assets/brand/doodle-swatches.png",
+      "w": 311,
+      "h": 640
+    },
+    "doodle-candle": {
+      "src": "/assets/brand/doodle-candle.png",
+      "w": 143,
+      "h": 640
+    },
+    "doodle-lamp": {
+      "src": "/assets/brand/doodle-lamp.png",
+      "w": 273,
+      "h": 640
+    },
+    "doodle-brushes": {
+      "src": "/assets/brand/doodle-brushes.png",
+      "w": 585,
+      "h": 640
+    },
+    "doodle-hand-craft": {
+      "src": "/assets/brand/doodle-hand-craft.png",
+      "w": 640,
+      "h": 383
+    },
+    "doodle-frame": {
+      "src": "/assets/brand/doodle-frame.png",
+      "w": 640,
+      "h": 550
+    },
+    "doodle-cushions": {
+      "src": "/assets/brand/doodle-cushions.png",
+      "w": 640,
+      "h": 486
+    }
+  },
+  "bannersDesktop": [
+    {
+      "src": "/assets/banners/desktop-1.webp",
+      "w": 1920,
+      "h": 800,
+      "source": "homepage desktop 1.png"
+    },
+    {
+      "src": "/assets/banners/desktop-2.webp",
+      "w": 1920,
+      "h": 800,
+      "source": "homepage desktop 2.png"
+    },
+    {
+      "src": "/assets/banners/desktop-3.webp",
+      "w": 1920,
+      "h": 800,
+      "source": "homepage desktop 3.png"
+    },
+    {
+      "src": "/assets/banners/desktop-4.webp",
+      "w": 1920,
+      "h": 800,
+      "source": "homepage desktop 4.png"
+    }
+  ],
+  "bannersMobile": [
+    {
+      "src": "/assets/banners/mobile-1.webp",
+      "w": 1024,
+      "h": 1280,
+      "source": "homepage mobile 1.png"
+    },
+    {
+      "src": "/assets/banners/mobile-2.webp",
+      "w": 1024,
+      "h": 1280,
+      "source": "homepage mobile 2.png"
+    },
+    {
+      "src": "/assets/banners/mobile-3.webp",
+      "w": 1024,
+      "h": 1280,
+      "source": "homepage mobile 3.png"
+    }
+  ],
+  "products": {
+    "mark-of-hills": [
+      {
+        "src": "/assets/products/mark-of-hills/01-photo.webp",
+        "w": 1600,
+        "h": 1068,
+        "source": "IMG_0060.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/mark-of-hills/02-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_0076.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/mark-of-hills/03-photo.webp",
+        "w": 896,
+        "h": 1080,
+        "source": "IMG_9815.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/mark-of-hills/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_9831.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/mark-of-hills/05-photo.webp",
+        "w": 622,
+        "h": 800,
+        "source": "IMG_9839.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/mark-of-hills/06-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_9841.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      }
+    ],
+    "sun-kissed": [
+      {
+        "src": "/assets/products/sun-kissed/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0934.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/sun-kissed/02-photo.webp",
+        "w": 600,
+        "h": 800,
+        "source": "IMG_0955.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/sun-kissed/03-photo.webp",
+        "w": 1600,
+        "h": 1538,
+        "source": "IMG_0961.heic",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/sun-kissed/04-photo.webp",
+        "w": 1600,
+        "h": 1471,
+        "source": "IMG_0973.heic",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/sun-kissed/05-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0990.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/sun-kissed/06-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_1022.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ],
+    "timeless-bloom": [
+      {
+        "src": "/assets/products/timeless-bloom/01-photo.webp",
+        "w": 1600,
+        "h": 1193,
+        "source": "IMG_2010.heic",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/timeless-bloom/02-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_2013.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/timeless-bloom/03-photo.webp",
+        "w": 1024,
+        "h": 768,
+        "source": "IMG_2016.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/timeless-bloom/04-photo.webp",
+        "w": 819,
+        "h": 1600,
+        "source": "IMG_2022 2.heic",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/timeless-bloom/05-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_2031.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/timeless-bloom/06-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_2039.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/timeless-bloom/07-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_2043.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/timeless-bloom/08-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_2045.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ],
+    "gulaboo-baithak": [
+      {
+        "src": "/assets/products/gulaboo-baithak/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1190.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/02-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1192.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/03-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1195.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1198.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/05-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1250.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/06-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1255.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/07-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_1258.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/gulaboo-baithak/08-annotated.webp",
+        "w": 956,
+        "h": 1142,
+        "source": "Screenshot 2026-08-05 at 11.00.17\u202fPM.png",
+        "annotated": true,
+        "fromHeic": false
+      }
+    ],
+    "sunlit-botanica": [
+      {
+        "src": "/assets/products/sunlit-botanica/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0074.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/sunlit-botanica/02-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0090.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/sunlit-botanica/03-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0097.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/sunlit-botanica/04-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_0117.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/sunlit-botanica/05-photo.webp",
+        "w": 900,
+        "h": 1600,
+        "source": "instories_88CC5A9D-7A7F-49AF-9B6B-A65C99B09EA6.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      }
+    ],
+    "ocean-resin-decor-platter": [
+      {
+        "src": "/assets/products/ocean-resin-decor-platter/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_2573.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/ocean-resin-decor-platter/02-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_2592.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/ocean-resin-decor-platter/03-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_2598.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      },
+      {
+        "src": "/assets/products/ocean-resin-decor-platter/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_2617.jpeg",
+        "annotated": false,
+        "fromHeic": false
+      }
+    ],
+    "floral-resin-mini-platter": [
+      {
+        "src": "/assets/products/floral-resin-mini-platter/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3889.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/floral-resin-mini-platter/02-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3890.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/floral-resin-mini-platter/03-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3893.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/floral-resin-mini-platter/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3897.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ],
+    "love-gently-tufted-coasters": [
+      {
+        "src": "/assets/products/love-gently-tufted-coasters/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0623.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/love-gently-tufted-coasters/02-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0680.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/love-gently-tufted-coasters/03-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0682.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/love-gently-tufted-coasters/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_0683.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ],
+    "floral-pearl-resin-coasters": [
+      {
+        "src": "/assets/products/floral-pearl-resin-coasters/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3875.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/floral-pearl-resin-coasters/02-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3877.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/floral-pearl-resin-coasters/03-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3881.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/floral-pearl-resin-coasters/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3883.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ],
+    "plum-and-tangerine": [
+      {
+        "src": "/assets/products/plum-and-tangerine/01-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3930.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/plum-and-tangerine/02-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3932.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/plum-and-tangerine/03-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_3933.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ],
+    "raw-wooden-lamp": [
+      {
+        "src": "/assets/products/raw-wooden-lamp/01-photo.webp",
+        "w": 1600,
+        "h": 1439,
+        "source": "IMG_3912.heic",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/raw-wooden-lamp/02-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_3914.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/raw-wooden-lamp/03-photo.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "IMG_3915.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      },
+      {
+        "src": "/assets/products/raw-wooden-lamp/04-photo.webp",
+        "w": 1200,
+        "h": 1600,
+        "source": "IMG_3917.HEIC",
+        "annotated": false,
+        "fromHeic": true
+      }
+    ]
+  },
+  "skippedMedia": [
+    {
+      "product": "sunlit-botanica",
+      "file": "instories_0F9EA45D-CD9C-4C49-855F-B76784CA383E.mov",
+      "reason": "MOV video (needs MP4 transcoding; ffmpeg unavailable)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+# Raw source archive (152 MB HEIC originals); optimized web assets live in public/assets/
+/assets/
