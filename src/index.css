@@ -298,12 +298,31 @@
   animation: dt-liquid-mobile 14s ease-in-out infinite;
 }
 
+/* Subtle cinematic drift for story strip background video */
+@keyframes dt-story-video-motion {
+  0% {
+    transform: scale(1.04) translate3d(-1%, -0.5%, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(1%, 0.8%, 0);
+  }
+  100% {
+    transform: scale(1.05) translate3d(-0.6%, 1%, 0);
+  }
+}
+
+.dt-story-video {
+  animation: dt-story-video-motion 24s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .dt-marquee-track,
+  .dt-story-video,
   .dt-liquid-drift-main,
   .dt-liquid-drift-alt,
   .dt-liquid-drift-slow,

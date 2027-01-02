@@ -111,12 +111,22 @@ export function AboutPage() {
       <section className="dt-section">
         <div className="dt-container grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
           <Reveal className="lg:col-span-6">
-            {/* Explicitly left empty because founder candid photo was not supplied */}
-            <PhotoPlaceholder
-              label="Founder & Studio Candid Photo"
-              hint="Photo slot from About us.pdf — please share a candid photo of Deepti Saxena / the studio."
-              aspectClass="aspect-[4/5]"
-            />
+            <figure className="relative mx-auto max-w-[520px] lg:max-w-none">
+              <div
+                aria-hidden="true"
+                className="absolute -inset-2.5 rounded-[calc(var(--radius-xl)+0.5rem)] border border-[var(--color-peach)] bg-[var(--color-peach-tint)] sm:-inset-3"
+              />
+              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[var(--radius-xl)] bg-[var(--color-cream-warm)] shadow-[var(--shadow-card)]">
+                <img
+                  src="/assets/story/founder-deepti-and-mom.webp"
+                  alt="Deepti Saxena, Founder & Lead Designer of driPtee Studio, alongside her mother"
+                  className="h-full w-full object-cover object-[50%_20%]"
+                />
+              </div>
+              <figcaption className="relative z-10 mt-4 text-center text-xs font-medium tracking-[0.04em] text-[var(--color-ink-muted)]">
+                Deepti Saxena &amp; her mother — the heart behind driPtee Studio
+              </figcaption>
+            </figure>
           </Reveal>
 
           <Reveal delay={0.12} className="lg:col-span-6">

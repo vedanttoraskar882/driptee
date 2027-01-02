@@ -311,26 +311,55 @@ export function HomePage() {
       </section>
 
       {/* 3. BRAND INTRODUCTION STRIP (Block B from homepage blocks.pdf) */}
-      <section className="relative overflow-hidden bg-[var(--color-pink)] py-16 text-[#fffdf9] sm:py-24">
+      <section className="relative flex min-h-[460px] items-center overflow-hidden bg-[var(--color-pink)] py-20 text-[#fffdf9] sm:min-h-[540px] sm:py-28">
+        {/* Moving Animated Background Video (only inside this pink story strip) */}
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/assets/story/brand-story-poster.webp"
+          aria-hidden="true"
+          className="dt-story-video pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
+        >
+          <source src="/assets/story/brand-story-bg.mp4" type="video/mp4" />
+        </video>
+
+        {/* Controlled Brand Pink Wash + Soft Center Legibility Scrim */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse 75% 75% at 50% 50%, rgba(237, 17, 98, 0.72) 0%, rgba(237, 17, 98, 0.54) 65%, rgba(237, 17, 98, 0.68) 100%)',
+          }}
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[#1E1E1E]/22"
+        />
+
         <FloatingDoodle
           src={BRAND.doodles.swatches}
-          className="absolute bottom-4 left-6 hidden w-20 opacity-20 brightness-0 invert lg:block"
+          className="absolute bottom-4 left-6 z-[2] hidden w-20 opacity-28 brightness-0 invert lg:block"
           distance={8}
           rotate={5}
         />
-        <div className="dt-container-narrow relative text-center">
+
+        <div className="dt-container-narrow relative z-10 text-center">
           <Reveal>
             <img
               src={BRAND.logos.mainSquare}
               alt="driPtee logo mark"
-              className="mx-auto mb-6 h-16 w-16 rounded-2xl border border-white/25 object-cover shadow-lg sm:h-20 sm:w-20"
+              className="mx-auto mb-6 h-16 w-16 rounded-2xl border border-white/35 object-cover shadow-[0_14px_34px_rgba(30,30,30,0.28)] sm:h-20 sm:w-20"
             />
-            <p className="font-display text-[length:var(--text-2xl)] leading-[1.35] font-normal">
+            <p className="mx-auto max-w-3xl font-display text-[length:var(--text-2xl)] leading-[1.36] font-normal text-[#FFFDF9] drop-shadow-[0_2px_12px_rgba(30,30,30,0.32)]">
               {BRAND.introStrip.copy}
             </p>
             <Link
               to={BRAND.introStrip.ctaTo}
-              className="dt-btn dt-btn-outline-light mt-8"
+              className="dt-btn dt-btn-outline-light mt-9 shadow-[0_10px_28px_rgba(30,30,30,0.18)]"
             >
               {BRAND.introStrip.ctaLabel}
               <ArrowRight className="h-4 w-4" />
