@@ -326,23 +326,15 @@ export function HomePage() {
           <source src="/assets/story/brand-story-bg.mp4" type="video/mp4" />
         </video>
 
-        {/* Controlled Brand Pink Wash + Soft Center Legibility Scrim */}
+        {/* Light 10% Brand Pink Tint so the natural video shines clearly */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background:
-              'radial-gradient(ellipse 75% 75% at 50% 50%, rgba(237, 17, 98, 0.72) 0%, rgba(237, 17, 98, 0.54) 65%, rgba(237, 17, 98, 0.68) 100%)',
-          }}
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[#1E1E1E]/22"
+          className="pointer-events-none absolute inset-0 bg-[#ED1162]/10"
         />
 
         <FloatingDoodle
           src={BRAND.doodles.swatches}
-          className="absolute bottom-4 left-6 z-[2] hidden w-20 opacity-28 brightness-0 invert lg:block"
+          className="absolute bottom-4 left-6 z-[2] hidden w-20 opacity-40 brightness-0 invert drop-shadow-sm lg:block"
           distance={8}
           rotate={5}
         />
@@ -352,14 +344,20 @@ export function HomePage() {
             <img
               src={BRAND.logos.mainSquare}
               alt="driPtee logo mark"
-              className="mx-auto mb-6 h-16 w-16 rounded-2xl border border-white/35 object-cover shadow-[0_14px_34px_rgba(30,30,30,0.28)] sm:h-20 sm:w-20"
+              className="mx-auto mb-6 h-16 w-16 rounded-2xl border border-white/45 object-cover shadow-[0_14px_34px_rgba(30,30,30,0.28)] sm:h-20 sm:w-20"
             />
-            <p className="mx-auto max-w-3xl font-display text-[length:var(--text-2xl)] leading-[1.36] font-normal text-[#FFFDF9] drop-shadow-[0_2px_12px_rgba(30,30,30,0.32)]">
+            <p
+              className="mx-auto max-w-3xl font-display text-[length:var(--text-2xl)] leading-[1.36] font-medium text-[#FFFDF9]"
+              style={{
+                textShadow:
+                  '0 2px 14px rgba(30, 30, 30, 0.72), 0 1px 4px rgba(30, 30, 30, 0.58)',
+              }}
+            >
               {BRAND.introStrip.copy}
             </p>
             <Link
               to={BRAND.introStrip.ctaTo}
-              className="dt-btn dt-btn-outline-light mt-9 shadow-[0_10px_28px_rgba(30,30,30,0.18)]"
+              className="dt-btn dt-btn-outline-light mt-9 bg-[#1E1E1E]/28 shadow-[0_10px_28px_rgba(30,30,30,0.25)]"
             >
               {BRAND.introStrip.ctaLabel}
               <ArrowRight className="h-4 w-4" />
