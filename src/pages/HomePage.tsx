@@ -477,41 +477,68 @@ export function HomePage() {
       </section>
 
       {/* 7. CUSTOM & CORPORATE GIFTING SHOWCASE */}
-      <section className="relative overflow-hidden bg-[var(--color-peach)] py-16 sm:py-24">
-        <div className="dt-container grid items-center gap-10 lg:grid-cols-12">
-          <Reveal className="lg:col-span-6">
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/80 px-3.5 py-1 text-[11px] font-semibold tracking-[0.14em] text-[var(--color-orange)] uppercase">
+      <section className="relative flex min-h-[460px] items-center overflow-hidden bg-[var(--color-peach)] py-20 text-[#FFFDF9] sm:min-h-[540px] sm:py-28">
+        {/* Moving Animated Background Video */}
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/assets/gifting/custom-gifting-poster.webp"
+          aria-hidden="true"
+          className="dt-story-video pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
+        >
+          <source src="/assets/gifting/custom-gifting-bg.mp4" type="video/mp4" />
+        </video>
+
+        {/* Light 10% Brand Peach Tint matching the Story Strip opacity */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[#FDD1B0]/10"
+        />
+
+        <div className="dt-container-narrow relative z-10 text-center">
+          <Reveal>
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#FFFDF9]/92 px-4 py-1.5 text-[11px] font-semibold tracking-[0.14em] text-[var(--color-orange)] uppercase shadow-sm">
               Custom &amp; Gifting
             </span>
-            <h2 className="mt-4 font-display text-[length:var(--text-3xl)] font-medium text-[var(--color-charcoal)]">
+            <h2
+              className="mx-auto mt-5 max-w-2xl font-display text-[length:var(--text-3xl)] font-medium text-[#FFFDF9]"
+              style={{
+                textShadow:
+                  '0 2px 16px rgba(30, 30, 30, 0.72), 0 1px 4px rgba(30, 30, 30, 0.58)',
+              }}
+            >
               Thoughtful Gifting, Dressed in driPtee Colour.
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-[var(--color-charcoal)]/80 sm:text-base">
+            <p
+              className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed font-medium text-[#FFFDF9] sm:text-base"
+              style={{
+                textShadow:
+                  '0 2px 14px rgba(30, 30, 30, 0.74), 0 1px 4px rgba(30, 30, 30, 0.6)',
+              }}
+            >
               Custom commissions, wedding &amp; festive gifting, wholesale, retail, and interior
               trade partnerships — curated in small batches from our Lucknow studio.
             </p>
-            <p className="mt-4 inline-block rounded-xl bg-white/75 px-4 py-2.5 text-xs font-medium text-[var(--color-charcoal)]">
+            <p className="mx-auto mt-5 inline-block rounded-full bg-[#FFFDF9]/90 px-5 py-2 text-xs font-medium text-[var(--color-charcoal)] shadow-sm backdrop-blur-sm">
               Custom orders require a 50% advance deposit and 10–14 days production lead time.
             </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link to="/pages/work-with-us" className="dt-btn dt-btn-dark">
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <Link
+                to="/pages/work-with-us"
+                className="dt-btn dt-btn-dark shadow-[0_10px_28px_rgba(30,30,30,0.28)]"
+              >
                 Explore Custom &amp; Gifting
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link to="/collections/coasters" className="dt-btn dt-btn-outline">
+              <Link
+                to="/collections/coasters"
+                className="dt-btn dt-btn-outline-light bg-[#1E1E1E]/28 shadow-[0_10px_28px_rgba(30,30,30,0.24)]"
+              >
                 Gifting Under ₹1,000
               </Link>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.12} className="lg:col-span-6">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--radius-xl)] shadow-[var(--shadow-card)] sm:aspect-[5/4]">
-              <img
-                src="/assets/banners/mobile-3.webp"
-                alt="driPtee Studio custom peach gift bags with orange ribbon handles"
-                loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-              />
             </div>
           </Reveal>
         </div>
