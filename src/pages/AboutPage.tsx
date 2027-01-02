@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { BRAND } from '@/config/brand';
@@ -11,6 +12,72 @@ import {
 } from '@/components/motion/MotionPrimitives';
 import { PhotoPlaceholder } from '@/components/ui/PhotoPlaceholder';
 import { TrustStrip } from '@/components/ui/TrustStrip';
+
+function MediumCardMedia({
+  gallery,
+  title,
+  missingPhotoLabel,
+}: {
+  gallery: ReadonlyArray<{ readonly src: string; readonly alt: string }>;
+  title: string;
+  missingPhotoLabel: string;
+}) {
+  const [activeIdx, setActiveIdx] = useState(0);
+
+  if (gallery.length === 0) {
+    return (
+      <div className="p-4 pb-0">
+        <PhotoPlaceholder
+          label={missingPhotoLabel}
+          hint="Photo to be supplied."
+          aspectClass="aspect-[4/3]"
+        />
+      </div>
+    );
+  }
+
+  if (gallery.length === 1) {
+    return (
+      <ParallaxImage
+        src={gallery[0].src}
+        alt={gallery[0].alt || title}
+        className="aspect-[4/3] w-full"
+        strength={28}
+      />
+    );
+  }
+
+  return (
+    <div className="group relative aspect-[4/3] w-full overflow-hidden bg-[var(--color-cream-warm)]">
+      {gallery.map((img, i) => (
+        <img
+          key={img.src}
+          src={img.src}
+          alt={img.alt}
+          loading="lazy"
+          className={`absolute inset-0 h-full w-full object-cover transition-all duration-700 ease-[var(--ease-editorial)] ${
+            i === activeIdx
+              ? 'scale-100 opacity-100'
+              : 'scale-105 opacity-0'
+          }`}
+        />
+      ))}
+      <div className="absolute bottom-3 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-[var(--color-charcoal)]/55 px-2.5 py-1.5 backdrop-blur-sm">
+        {gallery.map((img, i) => (
+          <button
+            key={img.src}
+            type="button"
+            onClick={() => setActiveIdx(i)}
+            aria-label={`View ${title} photo ${i + 1}`}
+            className={`h-1.5 rounded-full transition-all duration-300 ${
+              i === activeIdx ? 'w-5 bg-[var(--color-peach)]' : 'w-1.5 bg-white/60 hover:bg-white'
+            }`}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export function AboutPage() {
   return (
@@ -103,22 +170,11 @@ export function AboutPage() {
             {OUR_STORY_CONTENT.mediums.map((m, idx) => (
               <Reveal key={m.title} delay={idx * 0.08}>
                 <article className="flex h-full flex-col overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-border)] bg-[var(--color-surface)]">
-                  {m.fallbackImage ? (
-                    <ParallaxImage
-                      src={m.fallbackImage}
-                      alt={m.title}
-                      className="aspect-[4/3] w-full"
-                      strength={28}
-                    />
-                  ) : (
-                    <div className="p-4 pb-0">
-                      <PhotoPlaceholder
-                        label={m.missingPhotoLabel}
-                        hint="Add a macro Teak wood base detail photo to fill this slot."
-                        aspectClass="aspect-[4/3]"
-                      />
-                    </div>
-                  )}
+                  <MediumCardMedia
+                    gallery={m.gallery}
+                    title={m.title}
+                    missingPhotoLabel={m.missingPhotoLabel}
+                  />
                   <div className="flex flex-1 flex-col p-6">
                     <h3 className="font-display text-2xl font-medium text-[var(--color-charcoal)]">
                       {m.title}

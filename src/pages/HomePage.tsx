@@ -17,31 +17,36 @@ import {
   Reveal,
   StaggerRevealGrid,
 } from '@/components/motion/MotionPrimitives';
+import { OrganicLiquidBackground } from '@/components/motion/OrganicLiquidBackground';
 
 const HERO_SLIDES = [
   {
-    desktop: '/assets/banners/desktop-1.webp',
-    mobile: '/assets/banners/mobile-1.webp',
+    src: '/assets/banners/mobile-1.webp',
     alt: 'Gulaboo Baithak hand-painted lotus and block-print dining table linen set',
     caption: 'Gulaboo Baithak — Table Linens',
+    tag: 'Hand-Painted Set',
+    to: '/products/gulaboo-baithak',
   },
   {
-    desktop: '/assets/banners/desktop-2.webp',
-    mobile: '/assets/banners/mobile-2.webp',
+    src: '/assets/products/mark-of-hills/03-photo.webp',
     alt: 'Mark of Hills hand-painted cushion covers styled in rust, mustard and cream',
     caption: 'Mark of Hills — Hand-Painted Cushions',
+    tag: 'Bestseller',
+    to: '/products/mark-of-hills',
   },
   {
-    desktop: '/assets/banners/desktop-3.webp',
-    mobile: '/assets/banners/mobile-1.webp',
+    src: '/assets/banners/mobile-2.webp',
+    alt: 'Sunlit Botanica natural wood and poured resin platter in warm candlelight',
+    caption: 'Sunlit Botanica — Resin & Wood Platter',
+    tag: 'One of a Kind',
+    to: '/products/sunlit-botanica',
+  },
+  {
+    src: '/assets/products/sun-kissed/02-photo.webp',
     alt: 'Sun Kissed scalloped mini cushion covers picnic spread',
     caption: 'Sun Kissed — Mini Cushions',
-  },
-  {
-    desktop: '/assets/banners/desktop-4.webp',
-    mobile: '/assets/banners/mobile-2.webp',
-    alt: 'Timeless Bloom ruffled table linen set with hand-painted hummingbird napkins',
-    caption: 'Timeless Bloom — Table Linens',
+    tag: 'New Arrival',
+    to: '/products/sun-kissed',
   },
 ];
 
@@ -86,100 +91,140 @@ export function HomePage() {
 
   return (
     <PageTransition>
-      {/* 1. FULL-WIDTH ARTISTIC HERO */}
-      <section className="relative min-h-[78vh] w-full overflow-hidden bg-[var(--color-charcoal)] sm:min-h-[84vh]">
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={slideIdx}
-            initial={prefersReduced ? false : { opacity: 0.35, scale: 1.05 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={prefersReduced ? undefined : { opacity: 0 }}
-            transition={{ duration: 1.05, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute inset-0"
-          >
-            <picture>
-              <source media="(max-width: 767px)" srcSet={activeSlide.mobile} />
-              <img
-                src={activeSlide.desktop}
-                alt={activeSlide.alt}
-                className="h-full w-full object-cover object-center"
-              />
-            </picture>
-          </motion.div>
-        </AnimatePresence>
+      {/* 1. ARTISTIC HERO WITH ANIMATED ORGANIC LIQUID BACKGROUND */}
+      <section className="relative min-h-[78vh] w-full overflow-hidden bg-[#FFFDF9] sm:min-h-[84vh]">
+        {/* Flowing Layered Organic Liquid Artwork (strict brand palette) */}
+        <OrganicLiquidBackground />
 
-        {/* Soft warm editorial gradient overlay for crisp legibility */}
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-[#1e1e1e]/78 via-[#1e1e1e]/26 to-transparent"
-          aria-hidden="true"
+        {/* Subtle editorial floating brand doodle (desktop only) */}
+        <FloatingDoodle
+          src={BRAND.doodles.brushes}
+          className="absolute top-10 left-[44%] z-[2] hidden w-16 opacity-35 xl:block"
+          distance={8}
+          duration={6.5}
+          rotate={4}
         />
 
-        {/* Hero Content */}
-        <div className="dt-container relative z-10 flex min-h-[78vh] flex-col justify-end pt-24 pb-14 sm:min-h-[84vh] sm:pb-20">
-          <div className="max-w-3xl">
+        {/* Editorial Split Hero Content */}
+        <div className="dt-container relative z-10 grid min-h-[76vh] items-center gap-10 pt-10 pb-20 sm:min-h-[82vh] lg:grid-cols-12 lg:gap-10 lg:pt-8 lg:pb-24">
+          {/* Left: Sharp Brand Typography & CTAs on airy warm clearing */}
+          <div className="lg:col-span-7 lg:pr-8">
             <motion.span
-              initial={prefersReduced ? false : { opacity: 0, y: 14 }}
+              initial={prefersReduced ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55 }}
-              className="inline-flex items-center gap-2 rounded-full bg-[var(--color-cream)]/16 px-4 py-1.5 text-[11px] font-semibold tracking-[0.16em] text-[var(--color-peach)] uppercase backdrop-blur-md"
+              className="inline-flex items-center gap-2 rounded-full border border-[#ED1162]/20 bg-[#FFFDF9]/92 px-4 py-1.5 text-[11px] font-semibold tracking-[0.16em] text-[#ED1162] uppercase shadow-sm backdrop-blur-sm"
             >
-              <Sparkles className="h-3.5 w-3.5 text-[var(--color-yellow)]" />
+              <Sparkles className="h-3.5 w-3.5 text-[#FBAC18]" />
               Handcrafted in Lucknow · Small-Batch Studio
             </motion.span>
 
             <HeadlineReveal
               text={BRAND.hero.headline}
-              className="mt-5 font-display text-[length:var(--text-hero)] leading-[1.04] font-medium text-[#fffdf9] drop-shadow-sm"
+              className="mt-6 max-w-[610px] font-display text-[length:var(--text-hero)] leading-[1.03] font-medium text-[#1E1E1E]"
             />
 
             <motion.p
-              initial={prefersReduced ? false : { opacity: 0, y: 16 }}
+              initial={prefersReduced ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.22, duration: 0.65 }}
-              className="mt-5 max-w-xl text-base leading-relaxed text-[#fffdf9]/90 sm:text-lg"
+              transition={{ delay: 0.2, duration: 0.6 }}
+              className="mt-6 max-w-lg text-base leading-relaxed text-[#1E1E1E]/88 sm:text-lg"
             >
               {BRAND.hero.subtext}
             </motion.p>
 
             <motion.div
-              initial={prefersReduced ? false : { opacity: 0, y: 16 }}
+              initial={prefersReduced ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.34, duration: 0.65 }}
+              transition={{ delay: 0.32, duration: 0.6 }}
               className="mt-8 flex flex-wrap gap-3.5"
             >
               <Link to={BRAND.hero.primaryCta.to} className="dt-btn dt-btn-primary">
                 {BRAND.hero.primaryCta.label}
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link to={BRAND.hero.secondaryCta.to} className="dt-btn dt-btn-outline-light">
+              <Link to={BRAND.hero.secondaryCta.to} className="dt-btn dt-btn-outline">
                 {BRAND.hero.secondaryCta.label}
               </Link>
             </motion.div>
-          </div>
 
-          {/* Slide indicators & active piece tag */}
-          <div className="mt-10 flex items-center justify-between gap-4 border-t border-white/18 pt-5">
-            <p className="text-xs font-medium tracking-[0.06em] text-white/80">
-              {activeSlide.caption}
-            </p>
-            <div className="flex items-center gap-2" role="tablist" aria-label="Hero slides">
-              {HERO_SLIDES.map((s, i) => (
-                <button
-                  key={s.desktop}
-                  type="button"
-                  role="tab"
-                  aria-selected={i === slideIdx}
-                  aria-label={`Show slide ${i + 1}: ${s.caption}`}
-                  onClick={() => setSlideIdx(i)}
-                  className={`h-2 rounded-full transition-all duration-300 ${
-                    i === slideIdx
-                      ? 'w-8 bg-[var(--color-yellow)]'
-                      : 'w-2 bg-white/45 hover:bg-white/80'
-                  }`}
-                />
-              ))}
+            {/* Brand colour dots micro-accent */}
+            <div className="mt-9 hidden items-center gap-3 text-xs font-medium text-[#1E1E1E]/65 sm:flex">
+              <div className="flex items-center gap-1.5" aria-hidden="true">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#ED1162]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#EF4523]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#FBAC18]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#FDD1B0] ring-1 ring-[#1E1E1E]/15" />
+              </div>
+              <span>{BRAND.tagline} · Unfiltered Real Craft Photography</span>
             </div>
           </div>
+
+          {/* Right: Unfiltered Real Product Photography in Organic Arch Showcase */}
+          <motion.div
+            initial={prefersReduced ? false : { opacity: 0, scale: 0.96, y: 18 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
+            className="mx-auto w-full max-w-[420px] lg:col-span-5 lg:ml-auto lg:mr-0 lg:max-w-[445px]"
+          >
+            <div className="relative">
+              {/* Soft warm frame backing */}
+              <div
+                aria-hidden="true"
+                className="absolute -inset-2.5 rounded-t-[999px] rounded-b-[2rem] border border-[#FFFDF9]/80 bg-[#FFFDF9]/32 backdrop-blur-[2px] sm:-inset-3"
+              />
+
+              {/* Arched Showcase Window — ZERO colour filters on product photo */}
+              <Link
+                to={activeSlide.to}
+                className="group relative block aspect-[4/4.65] w-full overflow-hidden rounded-t-[999px] rounded-b-[1.5rem] bg-[#FDD1B0]/30 shadow-[0_24px_60px_rgba(30,30,30,0.18)]"
+              >
+                <AnimatePresence mode="sync">
+                  <motion.img
+                    key={activeSlide.src}
+                    src={activeSlide.src}
+                    alt={activeSlide.alt}
+                    initial={prefersReduced ? false : { opacity: 0, scale: 1.04 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={prefersReduced ? undefined : { opacity: 0 }}
+                    transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
+                    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  />
+                </AnimatePresence>
+
+                <span className="absolute bottom-4 left-4 z-10 rounded-full bg-[#FFFDF9]/95 px-3.5 py-1 text-[10px] font-semibold tracking-[0.12em] text-[#ED1162] uppercase shadow-sm">
+                  {activeSlide.tag}
+                </span>
+              </Link>
+
+              {/* Caption & Slide Controls (dots on left so fixed concierge button never hides them) */}
+              <div className="relative z-10 mt-4 flex items-center justify-between gap-3 rounded-full border border-[#1E1E1E]/10 bg-[#FFFDF9]/94 px-4 py-2.5 shadow-[0_8px_24px_rgba(30,30,30,0.08)] backdrop-blur-sm">
+                <div className="flex shrink-0 items-center gap-1.5" role="tablist" aria-label="Hero slides">
+                  {HERO_SLIDES.map((s, i) => (
+                    <button
+                      key={s.src}
+                      type="button"
+                      role="tab"
+                      aria-selected={i === slideIdx}
+                      aria-label={`Show slide ${i + 1}: ${s.caption}`}
+                      onClick={() => setSlideIdx(i)}
+                      className={`h-2 rounded-full transition-all duration-300 ${
+                        i === slideIdx
+                          ? 'w-6 bg-[#ED1162]'
+                          : 'w-2 bg-[#1E1E1E]/25 hover:bg-[#EF4523]'
+                      }`}
+                    />
+                  ))}
+                </div>
+                <Link
+                  to={activeSlide.to}
+                  className="truncate text-xs font-semibold text-[#1E1E1E] transition-colors hover:text-[#ED1162]"
+                >
+                  {activeSlide.caption}
+                </Link>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 

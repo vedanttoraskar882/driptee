@@ -216,13 +216,101 @@
   color: var(--color-ink-muted);
 }
 
+/* Organic Liquid Background Gentle Drift Cycles (14s–24s) */
+@keyframes dt-liquid-float-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  33% {
+    transform: translate3d(14px, -18px, 0) scale(1.035) rotate(1.6deg);
+  }
+  66% {
+    transform: translate3d(-12px, 12px, 0) scale(0.98) rotate(-1.2deg);
+  }
+}
+
+@keyframes dt-liquid-float-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-18px, 16px, 0) scale(1.04) rotate(-2deg);
+  }
+}
+
+@keyframes dt-liquid-float-c {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  40% {
+    transform: translate3d(12px, 14px, 0) scale(1.03) rotate(1.4deg);
+  }
+  80% {
+    transform: translate3d(-10px, -10px, 0) scale(0.975) rotate(-0.8deg);
+  }
+}
+
+@keyframes dt-liquid-mobile {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6px, -10px, 0) scale(1.025);
+  }
+}
+
+.dt-liquid-drift-main,
+.dt-liquid-drift-alt,
+.dt-liquid-drift-slow,
+.dt-liquid-drift-orange,
+.dt-liquid-drift-ribbon,
+.dt-liquid-drift-mobile {
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.dt-liquid-drift-main {
+  animation: dt-liquid-float-a 20s ease-in-out infinite;
+}
+
+.dt-liquid-drift-alt {
+  animation: dt-liquid-float-b 24s ease-in-out infinite;
+}
+
+.dt-liquid-drift-slow {
+  animation: dt-liquid-float-c 22s ease-in-out infinite;
+}
+
+.dt-liquid-drift-orange {
+  animation: dt-liquid-float-a 17s ease-in-out infinite reverse;
+}
+
+.dt-liquid-drift-ribbon {
+  animation: dt-liquid-float-b 15s ease-in-out infinite;
+}
+
+.dt-liquid-drift-mobile {
+  animation: dt-liquid-mobile 14s ease-in-out infinite;
+}
+
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .dt-marquee-track {
-    animation: none;
+  .dt-marquee-track,
+  .dt-liquid-drift-main,
+  .dt-liquid-drift-alt,
+  .dt-liquid-drift-slow,
+  .dt-liquid-drift-orange,
+  .dt-liquid-drift-ribbon,
+  .dt-liquid-drift-mobile {
+    animation: none !important;
   }
   *,
   *::before,

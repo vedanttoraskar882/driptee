@@ -173,18 +173,28 @@ export const OUR_STORY_CONTENT = {
       body: "Drawing directly from Deepti's background in textile design, our fabrics are treated as canvases. From dining linens to heritage-inspired poly linen cushions, every motif is painted by hand, celebrating organic variations that machine prints can never replicate.",
       missingPhotoLabel: 'Close-up of hand-painted botanical/heritage fabric (photo slot optional — add macro shot)',
       fallbackImage: '/assets/banners/mobile-1.webp',
+      gallery: [
+        { src: '/assets/banners/mobile-1.webp', alt: 'Hand-painted botanical lotus textile detail' },
+      ],
     },
     {
       title: 'Bespoke Resin Art',
       body: 'Poured in layers and cured with precision, our resin work captures movement, depth, and vibrant color—turning functional platters into luminous centerpieces.',
       missingPhotoLabel: 'Close-up of resin inlay',
       fallbackImage: '/assets/banners/mobile-2.webp',
+      gallery: [
+        { src: '/assets/banners/mobile-2.webp', alt: 'Hand-poured glossy resin platter catching warm light' },
+      ],
     },
     {
       title: 'Teak Wood',
       body: 'Every great piece needs a strong foundation. We work with responsibly sourced, finely finished teak wood that grounds our vibrant pigments and ensures long-term durability in Indian climates.',
       missingPhotoLabel: 'Raw and finished Teak wood base detail',
-      fallbackImage: null,
+      fallbackImage: '/assets/story/teak-wood-grain.webp',
+      gallery: [
+        { src: '/assets/story/teak-wood-grain.webp', alt: 'Natural teak wood log cross-section showing organic grain rings' },
+        { src: '/assets/story/teak-wood-raw.webp', alt: 'Raw stacked teak wood timber slices with warm natural tones' },
+      ],
     },
   ],
   philosophyHeading: 'Bold Forms. Honest Materials. Zero Shortcuts.',
